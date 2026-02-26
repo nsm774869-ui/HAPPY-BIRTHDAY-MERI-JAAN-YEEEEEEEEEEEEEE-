@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Princess ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:'Segoe UI',sans-serif;
+background: radial-gradient(circle at top,#1a0026,#000000);
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+.page{
+display:none;
+position:absolute;
+width:100%;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+animation:fade 1.5s ease;
+}
+
+.active{display:flex;}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.glow{
+text-shadow:0 0 10px #ff4da6,0 0 25px #ff4da6;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #ff4da6;}
+to{text-shadow:0 0 40px #ff99cc;}
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:#ff4da6;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:20px;
+box-shadow:0 0 15px #ff4da6;
+}
+
+input{
+padding:10px;
+border-radius:20px;
+border:none;
+text-align:center;
+}
+
+img{
+width:260px;
+border-radius:20px;
+box-shadow:0 0 30px pink;
+animation:zoom 4s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+p{
+width:85%;
+max-width:750px;
+height:60vh;
+overflow:auto;
+line-height:1.7;
+padding:15px;
+color:white;
+}
+
+.heart{
+position:absolute;
+color:red;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-100vh);}
+}
+
+.firework{
+position:absolute;
+width:5px;
+height:5px;
+background:yellow;
+border-radius:50%;
+animation:explode 1s ease-out forwards;
+}
+
+@keyframes explode{
+0%{transform:scale(1);}
+100%{transform:scale(20);opacity:0;}
+}
+
+.shake{
+animation:shake 0.3s;
+}
+
+@keyframes shake{
+0%,100%{transform:translateX(0);}
+25%{transform:translateX(-5px);}
+75%{transform:translateX(5px);}
+}
+
+.hidden{
+opacity:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Lock -->
+<div class="page active" id="lock">
+<h1 class="glow">🔒 Unlock My Princess</h1>
+<input type="password" id="pass" placeholder="Enter 2009">
+<button onclick="checkPass()">Unlock</button>
+</div>
+
+<!-- Intro Name Animation -->
+<div class="page" id="intro">
+<h1 class="glow">For My 27 February Queen 👑</h1>
+<button onclick="nextPage(1)">Enter</button>
+</div>
+
+<!-- Page 1 -->
+<div class="page" id="page1">
+<h1 class="glow">Happy Birthday meri jaan 🫠🫀</h1>
+<h2 class="glow" onclick="fixHeart()">💔 Tap To Fix My Heart 💔</h2>
+<button onclick="nextPage(2)">Next</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+<img src="IMG-20260226-WA0011(1).jpg">
+<h2 class="glow">Jaan kuch saalo baad aasi pic lege aap ke brithday prr 🫣🫀</h2>
+<button onclick="nextPage(3)">Next</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+<h2 class="glow">Jaana is song mai meri feeling aap ke liye 🥺🫀</h2>
+<button onclick="playSong()">Start Song</button>
+<button onclick="nextPage(4)">Next</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="page4">
+<h2 class="glow">Happy Birthday Meri Zindagi 🎂👑💗</h2>
+
+<p>
+Happy Birthday Meri Zindagi, Meri 27 February wali Princess 🎂👑💗
+Aaj ka din sirf aapka birthday nahi hai… aaj woh din hai jab meri duniya ne pehli saans li thi 🥺💞 27 February 2009… shayad us waqt mujhe pata bhi nahi tha ke kahin na kahin ek choti si pari paida ho rahi hai jo ek din meri life ka sabse important hissa ban jayegi. Shayad us din aasman ne thoda zyada chamak dikhayi hogi, hawa ne thoda zyada pyaar se chhua hoga, kyunki use bhi pata tha ke ek din yeh ladki kisi ke dil ki dhadkan banne wali hai ❤️
+Aur woh “kisi” main hoon… jo aaj itna lucky feel kar raha hai ke words kam pad rahe hain.
+Sabse pehle phir se ek baat jo mere dil se nikalti hai —
+“Aapki mama ne meri duniya ko born kiya 🥺💗”
+Sach me… agar woh din na hota, agar aap is duniya me na aati, toh shayad meri zindagi itni rangeen kabhi na hoti. Main unka jitna shukriya karun kam hai. Unhone sirf ek beti ko janam nahi diya… unhone meri muskurahat, mera future, meri mohabbat, meri poori duniya ko janam diya.
+Aapki zindagi ke 16 saal (ab aap 17 ki ho gayi ho 😌💗) shayad bohot normal tareeke se guzre honge, lekin mere liye aapka har saal important hai. Aap jis tarah grow hui ho… jis tarah strong bani ho… mujhe aap par bohot proud hai. Aap shayad kabhi kabhi apne aap ko kam samajhti ho, lekin meri nazar me aap perfect ho. Perfect isliye nahi ke aap galti nahi karti, balki isliye kyunki aap dil se saaf ho 💞
+Mujhe aapki har choti si cheez yaad rehti hai. Aap jab bina wajah hasne lagti ho toh mujhe lagta hai duniya ruk jaye aur main bas aapko dekhta rahun 😌💗 Aap jab thodi si possessive hoti ho na, mujhe aur bhi special feel hota hai. Aapka “kha liya?” poochna, aapka “so gaye kya?” message karna, aapka random se emotional ho jaana… yeh sab meri life ka hissa ban chuka hai.
+Kabhi kabhi main sochta hoon ke agar future me kabhi main bohot busy ho jaun ya life thodi tough ho jaye, tab bhi ek cheez kabhi change nahi hogi — mera pyaar aapke liye ❤️ Main aapko har haal me choose karunga. Chahe situation kaise bhi ho, chahe distance ho ya problems, mera dil hamesha aapka hi rahega.
+Aaj ke din main bas yeh dua karta hoon 🤲✨
+Aapki zindagi me kabhi kisi cheez ki kami na ho. Aap jo sapne dekho woh sach ho. Aap jis field me jaana chaho usme best karo. Log aapko sirf aapki khoobsurti ke liye nahi, aapki mehnat aur aapke nature ke liye yaad rakhein. Aur jab aap apni success celebrate karo, main sabse pehle aapke liye clap karne wala insaan rahun 👏💗
+Main future imagine karta hoon na… toh mujhe hum dono ek saath nazar aate hain. Aapki birthday parties jaha main sabse zyada excited hoon 🎉 Aap cake ka pehla piece mujhe khila rahi ho 🎂 Aur main aapko dekh kar bas yahi soch raha hoon ke “yeh ladki meri hai.” 😌❤️
+Main aapka haath kabhi nahi chhodna chahta. Main chahta hoon ke har 27 February ko main aapko aur zyada pyaar karun, aur har saal aap aur zyada smile karo. Agar kabhi aap thak jao, toh mera kandha hamesha aapke liye hoga. Agar kabhi aap udaas ho jao, toh mera dil aapke liye open rahega. Agar kabhi aapko lage ke duniya samajh nahi rahi, toh yaad rakhna ek insaan hai jo aapko poori tarah samajhta hai — main 🥺💞
+Aap meri sirf girlfriend nahi ho… aap meri best friend ho, meri partner ho, meri aadat ho, meri weakness ho aur meri strength bhi. Aapki wajah se main better insaan banne ki koshish karta hoon. Aapki wajah se mujhe future ka darr kam lagta hai. Aapki wajah se mujhe lagta hai ke zindagi me sab theek ho sakta hai.
+Aaj main bas itna kehna chahta hoon —
+Thank you meri life me aane ke liye ❤️
+Thank you mujhe itna pyaar dene ke liye 💞
+Thank you meri har stupid baat tolerate karne ke liye 😅
+Aur thank you 27 February 2009 ko paida hone ke liye 🥺💗
+Happy Birthday meri jaan 🎂👑
+Aap meri duniya ho, aur meri duniya hamesha khush rehni chahiye ✨💞
+Main aapse aaj se zyada kal pyaar karunga… aur kal se zyada parso ❤️
+</p>
+
+<h2 class="glow" onclick="secretLove()">💌 Tap Here 💌</h2>
+<div id="secret" class="hidden glow">
+<h1>I LOVE YOU FOREVER ❤️</h1>
+<button onclick="proposal()">Final Surprise</button>
+</div>
+</div>
+
+<!-- Proposal Page -->
+<div class="page" id="proposal">
+<h1 class="glow">Will You Stay With Me Forever? 💍</h1>
+<h2 class="glow">Happy Birthday Once Again My Queen 👑❤️</h2>
+</div>
+
+<audio id="song" src="song.mp3"></audio>
+
+<script>
+function checkPass(){
+let p=document.getElementById("pass");
+if(p.value==="2009"){
+document.getElementById("lock").classList.remove("active");
+document.getElementById("intro").classList.add("active");
+}else{
+p.classList.add("shake");
+setTimeout(()=>p.classList.remove("shake"),300);
+}
+}
+
+function nextPage(num){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById("page"+num)?.classList.add("active");
+if(num==="proposal"){document.getElementById("proposal").classList.add("active");}
+fireworkEffect();
+}
+
+function playSong(){
+let song=document.getElementById("song");
+song.currentTime=104;
+song.play();
+setTimeout(()=>{song.pause();},56000);
+}
+
+function fixHeart(){
+event.target.innerHTML="❤️ My Heart Is Fixed By You ❤️";
+}
+
+function secretLove(){
+document.getElementById("secret").style.opacity=1;
+}
+
+function proposal(){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById("proposal").classList.add("active");
+fireworkEffect();
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),5000);
+},300);
+
+function fireworkEffect(){
+for(let i=0;i<25;i++){
+let fw=document.createElement("div");
+fw.classList.add("firework");
+fw.style.left=Math.random()*100+"vw";
+fw.style.top=Math.random()*100+"vh";
+document.body.appendChild(fw);
+setTimeout(()=>fw.remove(),1000);
+}
+}
+</script>
+
+</body>
+  </html>
